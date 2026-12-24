@@ -2,7 +2,14 @@ name: Daily Joke Commit
 
 on:
   schedule:
-    - cron: "0 3 * * *" # 3:00 AM UTC every day
+    # GitHub Actions cron is ALWAYS UTC.
+    # 19:00 UTC = 03:00 AM UTC+8 on the following calendar day.
+    # 23:00 UTC = 07:00 AM UTC+8 on the following calendar day.
+    # Two triggers per day act as a retry: scheduled runs can be delayed or
+    # dropped by GitHub, and the "nothing to commit" check makes the second
+    # run a harmless no-op when the first one already succeeded.
+    - cron: "0 19 * * *"
+    - cron: "0 23 * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,10 +23,11 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Write one joke with today's date
+      - name: Write one joke with today's date (UTC+8)
         run: |
-          DATE="$(date -u +%Y-%m-%d)"
-          DAY="$(date -u +%A)"
+          export TZ=Asia/Shanghai
+          DATE="$(date +%Y-%m-%d)"
+          DAY="$(date +%A)"
           JOKES=(
             "Why do programmers prefer dark mode? Because light attracts bugs."
             "Why don't scientists trust atoms? Because they make up everything."
@@ -30,7 +38,7 @@ jobs:
             "There are 10 kinds of people: those who understand binary and those who don't."
             "A SQL query walks into a bar, sees two tables and asks: Can I join you?"
           )
-          INDEX=$(( $(date -u +%s) / 86400 % ${#JOKES[@]} ))
+          INDEX=$(( $(date +%s) / 86400 % ${#JOKES[@]} ))
           printf '# Joke of the Day - %s (%s)\n\n%s\n' "$DATE" "$DAY" "${JOKES[$INDEX]}" > daily-joke.md
           echo "DATE=$DATE" >> "$GITHUB_ENV"
 
