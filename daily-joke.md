@@ -1,3 +1,3 @@
 # Joke of the Day - 2026-12-26 (Saturday)
 
-How do you organize a space party? You planet.
+I would tell you a UDP joke, but you might not get it.
