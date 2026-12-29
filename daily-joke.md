@@ -1,3 +1,3 @@
-# Joke of the Day - 2026-12-28 (Monday)
+# Joke of the Day - 2026-12-29 (Tuesday)
 
-A SQL query walks into a bar, sees two tables and asks: Can I join you?
+Why do programmers prefer dark mode? Because light attracts bugs.
