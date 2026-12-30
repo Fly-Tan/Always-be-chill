@@ -1,3 +1,3 @@
 # Joke of the Day - 2026-12-30 (Wednesday)
 
-Why do programmers prefer dark mode? Because light attracts bugs.
+Why don't scientists trust atoms? Because they make up everything.
