@@ -1,3 +1,3 @@
-# Joke of the Day - 2026-12-31 (Thursday)
+# Joke of the Day - 2027-01-01 (Friday)
 
 What do you call a fake noodle? An impasta.
