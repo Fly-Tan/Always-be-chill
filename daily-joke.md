@@ -1,3 +1,3 @@
-# Joke of the Day - 2026-12-30 (Wednesday)
+# Joke of the Day - 2026-12-31 (Thursday)
 
-Why don't scientists trust atoms? Because they make up everything.
+What do you call a fake noodle? An impasta.
