@@ -1,3 +1,3 @@
-# Joke of the Day - 2027-01-01 (Friday)
+# Joke of the Day - 2027-01-02 (Saturday)
 
-Why did the scarecrow win an award? Because he was outstanding in his field.
+How do you organize a space party? You planet.
